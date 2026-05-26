@@ -1,0 +1,10 @@
+{
+  "name": "caller-workflow-repo",
+  "version": "0.0.0",
+  "private": true,
+  "scripts": {
+    "lint": "echo \"No-op lint\"",
+    "test:unit": "echo \"No unit tests\"",
+    "test:integration": "echo \"No integration tests\""
+  }
+}
