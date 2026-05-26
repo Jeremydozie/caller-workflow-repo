@@ -1,0 +1,20 @@
+name: Call reusable Node.js CI
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+    branches:
+      - main
+
+jobs:
+  call-reusable-nodejs-ci:
+    uses: Jeremydozie/github-reusable-workflow/.github/workflows/nodejs-ci.yml@main
+    with:
+      node-version: "24"
+      working-directory: "."
+      run-integration-tests: true
+      upload-coverage: false
+    secrets:
+      CODECOV_TOKEN: ${{ secrets.CODECOV_TOKEN }}
