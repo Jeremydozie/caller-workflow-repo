@@ -10,7 +10,7 @@ on:
 
 jobs:
   call-reusable-nodejs-ci:
-    uses: Jeremydozie/github-reusable-workflow/.github/workflows/nodejs-ci.yml@main
+    uses: Jeremydozie/github-reusable-workflow/.github/workflows/nodejs-ci.yml@v1.0.2
     with:
       node-version: "24"
       working-directory: "."
